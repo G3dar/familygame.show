@@ -1,0 +1,338 @@
+================================================================================
+                          FAMILY GAME
+              Transcripcion completa y descripcion del proyecto
+================================================================================
+
+Fuente: Presentacion de Google Slides (14 diapositivas)
+Link: https://docs.google.com/presentation/d/1ti1mTnzjfjEtFdkmI01zSNszohFd6d6i5yR1RAvHyb8
+
+================================================================================
+TRANSCRIPCION DIAPOSITIVA POR DIAPOSITIVA
+================================================================================
+
+--- DIAPOSITIVA 1 ---
+(Texto sobre fondo gris)
+
+"No son disenos definitivos, hay mas de una version de cada personaje.
+Estos bocetos tienen arte original y referencias mezcladas."
+
+--- DIAPOSITIVA 2 ---
+(Imagenes: panoramica nocturna de Buenos Aires; chica gamer de espaldas frente
+a su computadora en un cuarto lleno de objetos y peluches. Logo "FAMILY GAME"
+en neon rosa.)
+
+"Ambar (14) casi no sale de su cuarto, su mundo parece estar unicamente en la
+pantalla de su computadora. Es un mundo aparentemente solitario y nocturno."
+
+--- DIAPOSITIVA 3 ---
+(Imagenes: logo "FAMILY GAME" en neon rosa; Ambar animada con hoodie azul,
+gorra y anteojos; su cuarto desordenado lleno de pantallas y objetos; Leo,
+su padre, un hombre de ~52 anos de aspecto preocupado con un gato negro.)
+
+"El encierro y la constante foco en las pantallas de Ambar llenan de
+preocupacion a su padre Leo (52, viudo), quien no solo pertenece a otra
+generacion, sino que tampoco entiende los codigos de la generacion de su hija."
+
+--- DIAPOSITIVA 4 ---
+(Imagenes: personajes animados coloridos con estetica de videojuego - un
+pajaro, una criatura azul redonda sobre hongos en un fondo real de naturaleza,
+una silueta oscura con ojos brillantes, una chica animada con cabello largo.
+Estilo visual que mezcla animacion con fondos reales/video.)
+
+"El universo online de Ambar es muy rico, con un estilo visual muy propio y
+colorido. La estetica sintetica de los juegos es la inspiracion para el diseno
+de personajes de esta historia protagonizada por una gamer. Es atractivo ver
+como conviven estas animaciones con fondos de video como este."
+
+--- DIAPOSITIVA 5 ---
+(Imagenes: personaje animado de mecanico/tallerista con estetica low-poly sobre
+fondo real de un taller mecanico. Contraste entre personaje digital y entorno
+fotografico real.)
+
+"El contraste entre los personajes del mundo digital y los fondos reales
+completa la estetica de FAMILY GAME. La gracia es que estos personajes habitan
+un mundo muy realista."
+
+--- DIAPOSITIVA 6 ---
+(Imagenes: multiples exploraciones de personajes animados sobre fondos reales
+portenos - calles de Buenos Aires, taxi amarillo, interior de local, fachadas.
+Diferentes estilos de rendering, algunos mas low-poly que otros.)
+
+"Algunas exploraciones de personajes sobre fondos portenos variados. Los que
+tienen los poligonos demasiado marcados me gustan menos."
+
+--- DIAPOSITIVA 7 ---
+(Imagenes: Ambar en version dark/cyberpunk con hoodie roja y anteojos
+brillantes; un koala azul/gris con espada; una nina pelirroja con anteojos
+rojos y vestido junto al logo "FAMILY GAME" en neon. Icono de Bitcoin/crypto.)
+
+"Ambar tiene alteregos y avatares online. Uno de ellos puede ser un koala azul
+o una nina mas iconica. Es una buena oportunidad para generar personajes
+iconicos con mucha personalidad."
+
+--- DIAPOSITIVA 8 ---
+(Imagenes: koala azul gigante sentado frente a una computadora en el cuarto de
+Ambar; versiones alternativas de Ambar en diferentes estilos - una con espada
+estilo RPG, otra con hoodie azul.)
+
+"Ambar tiene alteregos y avatares online. Uno de ellos puede ser un koala azul
+o una nina mas iconica. Tal vez en algun momento las realidades se cruzan o
+confunden y el avatar parece manejar la computadora?"
+
+--- DIAPOSITIVA 9 ---
+(Texto sobre fondo gris)
+
+"EL PROCESO.
+El plan es filmar las locaciones y las actuaciones para despues remplazarlas
+por las animaciones y asi lograr la mezcla en la que conviven una ciudad real
+y personajes animados del universo digital."
+
+--- DIAPOSITIVA 10 ---
+(Imagenes: comparacion lado a lado de actor real con gafas de tracking facial
+vs. el personaje animado resultante - un hombre con bigote sosteniendo un mate.
+Abajo: el personaje animado de Leo en version completa.)
+
+"La gracia de esta tecnica es calcar personajes con formas disenadas que no son
+realistas y lograr que la realidad filmada y la animacion convivan en un mismo
+universo."
+
+--- DIAPOSITIVA 11 ---
+(Imagenes: manos de latex/protesis con proporciones exageradas; personas
+trabajando en la construccion de disfraces/protesis; personaje animado de
+minero con pico.)
+
+"El plan es construir disfraces imitando personajes digitales, con morfologias
+particulares para filmar."
+
+--- DIAPOSITIVA 12 ---
+(Imagenes: foto de actor real con lineas rosas de rotoscopia/trazado
+superpuestas; al lado, el personaje animado resultante - un hombre mayor con
+bigote y barba canosa.)
+
+"Morfologias particulares para filmar."
+
+--- DIAPOSITIVA 13 ---
+(Imagenes: comparacion lado a lado - actor real con gafas de tracking vs.
+personaje animado resultante haciendo el mismo gesto con pulgares arriba.
+Link a video de prueba tecnica.)
+
+"Estas pruebas tecnicas tienen varios defectos a mejorar."
+
+Link de referencia: https://drive.google.com/file/d/10eOhmYxa1lbibJ9ZSC_ZbOnsdpq6Mj0y/view
+(Video: "toni test kling.mp4")
+
+--- DIAPOSITIVA 14 ---
+(Texto sobre fondo gris)
+
+"NOTAS para charlar sobre las pruebas
+
+1. Partir de morfologias interesantes.
+2. Por que es animada estetica, afianzar el concepto.
+3. El 3d con mucho detalle se ve choto si no esta muy bien animado. Algo mas
+   simple o mas arty puede conmover mas.
+4. La estetica puede existir mas alla del diseno de personaje. Una estetica
+   argenta, planos secuencias, camara mano, algo documental. Luces y
+   contraluces. Luces de noche."
+
+
+================================================================================
+DESCRIPCION COMPLETA DEL PROYECTO
+================================================================================
+
+TITULO: FAMILY GAME
+
+GENERO/FORMATO: Serie animada (o pelicula) que combina fondos filmados en
+video real con personajes animados digitales (tecnica mixta live-action +
+animacion).
+
+LOGLINE: Una adolescente gamer de 14 anos vive encerrada en su mundo digital
+mientras su padre viudo intenta desesperadamente conectar con ella a traves de
+la brecha generacional que los separa.
+
+--- PERSONAJES PRINCIPALES ---
+
+AMBAR (14 anos):
+- Adolescente que casi no sale de su cuarto.
+- Su mundo gira en torno a la pantalla de su computadora.
+- Vive en un universo aparentemente solitario y nocturno.
+- Su mundo online es rico, colorido y con un estilo visual muy propio.
+- Tiene alteregos y avatares online: un koala azul, una nina iconica con
+  anteojos rojos, y una version cyberpunk de si misma con hoodie roja.
+- Es una gamer, y la estetica sintetica de los videojuegos inspira el diseno
+  visual de toda la historia.
+- En algun momento las realidades (digital y fisica) podrian cruzarse o
+  confundirse, con el avatar "manejando" la computadora en el mundo real.
+
+LEO (52 anos, viudo):
+- Padre de Ambar.
+- Esta lleno de preocupacion por el encierro y la adiccion a las pantallas
+  de su hija.
+- Pertenece a otra generacion y no entiende los codigos de la generacion
+  de Ambar.
+- Visualmente representado como un hombre mayor, con gato negro, aspecto
+  humilde y preocupado.
+
+--- ESTETICA Y DIRECCION VISUAL ---
+
+Concepto central: Personajes animados con estetica digital/gaming conviviendo
+en un mundo real filmado. La mezcla de animacion y realidad ES la estetica
+de Family Game.
+
+Mundo real:
+- Fondos filmados en locaciones reales de Buenos Aires (calles portenas,
+  talleres, taxis, fachadas, interiores).
+- Estetica "argenta": planos secuencia, camara en mano, tono documental.
+- Luces y contraluces. Luces de noche.
+
+Mundo digital/animado:
+- Personajes con formas disenadas NO realistas (morfologias particulares,
+  proporciones exageradas).
+- Estetica inspirada en videojuegos y el universo digital.
+- El universo online de Ambar es colorido, vibrante, con personajes iconicos.
+- El contraste entre lo digital y lo real es el corazon visual del proyecto.
+
+Notas de diseno:
+- Los poligonos demasiado marcados no funcionan bien.
+- El 3D con mucho detalle se ve mal si no esta muy bien animado; algo mas
+  simple o mas "arty" puede conmover mas.
+- La estetica debe existir mas alla del diseno de personaje, abarcando
+  toda la direccion visual y fotografica.
+
+--- PROCESO DE PRODUCCION ---
+
+1. FILMACION: Se filman las locaciones reales de Buenos Aires y las actuaciones
+   de los actores en vivo.
+
+2. TRACKING/CAPTURA: Los actores usan gafas con puntos de tracking facial
+   y disfraces con morfologias particulares que imitan las proporciones de
+   los personajes digitales (manos grandes de latex, cuerpos con proporciones
+   exageradas).
+
+3. ROTOSCOPIA/REEMPLAZO: Se reemplazan los actores filmados por las versiones
+   animadas, "calcando" los personajes con formas disenadas no realistas
+   sobre la actuacion real.
+
+4. COMPOSICION FINAL: El resultado es la convivencia de una ciudad real
+   filmada con personajes animados del universo digital.
+
+--- ESTADO ACTUAL ---
+
+- El proyecto se encuentra en fase de desarrollo visual y pruebas tecnicas.
+- Los disenos de personajes NO son definitivos; hay multiples versiones y
+  los bocetos mezclan arte original con referencias.
+- Existe al menos un video de prueba tecnica ("toni test kling.mp4") que
+  muestra el proceso de reemplazo actor real -> personaje animado.
+- Las pruebas tecnicas tienen "varios defectos a mejorar" segun los propios
+  autores.
+- Hay notas pendientes para discutir sobre la direccion de las pruebas.
+
+--- REFERENCIAS VISUALES OBSERVADAS ---
+
+- Estilo de animacion low-poly / gaming pero no excesivamente poligonal.
+- Neon rosa para el logo y la identidad visual.
+- Influencias de cultura gamer, crypto/Bitcoin (aparece un icono).
+- Ambientacion nocturna para el mundo de Ambar.
+- Buenos Aires como escenario real (arquitectura portena, taxis, calles).
+- Tecnica similar a "A Scanner Darkly" o "Waking Life" pero con estetica
+  de videojuego en lugar de rotoscopia tradicional.
+
+
+================================================================================
+NOTAS DE LA CONVERSACION TONI / GERMAN (5 de marzo de 2026)
+================================================================================
+
+Transcripcion de llamada entre Antonio Balseiro (Toni, director del proyecto)
+y German Heller (German, consultado para pipeline/produccion tecnica).
+
+--- EQUIPO Y ROLES ---
+
+- ANTONIO BALSEIRO (Toni): Director del proyecto. Viene del mundo de la
+  animacion y el cine. Esta dirigiendo simultaneamente un corto en stop motion.
+  Busca vender el proyecto a una plataforma (Star Plus mencionado).
+- GERMAN HELLER: Consultado como experto en pipeline tecnico y 3D. Dirige
+  3DAR. Toni le pide ayuda para definir el proceso tecnico.
+- GASTON: Productor interesado en el proyecto. Va a aportar algo de plata
+  para hacer pruebas mejores. Le parece interesante el "making of" del
+  proceso tecnico como elemento de venta.
+- FRAN BECKY (Franco Becky): Disenador de personajes que Toni admira y
+  considera ideal para disenar los personajes de Family Game. Toni no tiene
+  plata actualmente para contratarlo.
+
+--- REFERENCIAS CLAVE ---
+
+- GORILLAZ: Referencia principal mencionada por Toni. Le gusta el estilo
+  3D "medio plastico, no hiperrealista". Piensa que el 3D sera mas facil
+  de integrar con el rodaje que el 2D. Le gusta la luz de interior y las
+  pantallas del video de Gorillaz.
+  NOTA de German: Lo que Toni hizo en las pruebas NO se parece a Gorillaz,
+  es otra estetica completamente diferente. Hay que definir mejor.
+- NO quiere estilo Linklater (A Scanner Darkly / Waking Life): "Esa cosa
+  wobbly de filtro medio a mano, medio compu, no me termina de gustar.
+  Siento que es medio viejuno y va a quedar viejuno rapido."
+- NO quiere "El Futuro Imposible" tampoco.
+- Busca algo que parezca 3D con render 2D, no rotoscopia clasica.
+
+--- PIPELINE Y PROCESO TECNICO (discusion) ---
+
+Enfoque propuesto por Toni:
+- Similar a AVATAR: motion capture de actores reales, luego reemplazo
+  por personajes animados.
+- Fondos 100% reales filmados en Buenos Aires (departamento, tachero, etc.).
+- Usar IA para el cambio/reemplazo de personajes.
+- No quiere que sea percibida como "pelicula hecha con AI" sino como
+  "mix media con un filtro inteligente".
+
+Consejos de German (pipeline):
+1. PRIMERO: Tener referencias visuales clarisimas en un moodboard y un
+   editado de video. Sin destino claro no se puede construir pipeline.
+2. SEGUNDO: Hacer ingenieria inversa desde la referencia para disenar
+   el pipeline tecnico.
+3. TERCERO: Recien ahi gastar plata en filmar material.
+4. La exploracion creativa es MUY diferente al trabajo de pipeline.
+   Pipeline necesita una vision creativa concreta como objetivo.
+5. German insiste: "Lo que faltaria es una referencia clara de a donde
+   estas queriendo llegar."
+
+Preocupaciones tecnicas:
+- Toni quiere camara en mano, mover el foco, movimientos de camara
+  -> esto dificulta muchisimo el pipeline de reemplazo.
+- Toni NO quiere un proceso artesanal toma por toma ("no quiero volver
+  a cinco pibes en compo laburando plano a plano para que no sea una
+  garcha"). Necesita un metodo que "salga con fritas" (semi-automatico).
+- German sugiere que Toni use herramientas de AI (Mid Journey, Crea)
+  para disenar personajes el mismo en vez de depender de Fran Becky.
+  "En 20 minutos podrias tener un personaje definido y el moodboard."
+
+--- IDEAS DE PRODUCCION (Toni) ---
+
+- Usar guantes con unas dibujadas para deformar mas el cuerpo del actor.
+- Poner cuello ortopedico o extensiones para alterar proporciones.
+- Actuar rapido y despues poner en camara lenta para lograr una "cadencia
+  medio rara que a veces es sorprendente".
+- Pensar morfologias interesantes: "si el viejo tiene unos hombros mas
+  grandotes y la cabecita mas chica", orejas exageradas, nariz grande, etc.
+
+--- ESTRATEGIA COMERCIAL ---
+
+- Objetivo: vender a una plataforma (Star Plus mencionado).
+- Toni siente que hay que moverse rapido, "no se tiene que enfriar".
+- Star Plus esta "cauteloso" con invertir en AI, pero un proyecto mix-media
+  que usa AI sin ser 100% AI podria ser atractivo.
+- El "making of" es un argumento de venta: "una pelicula hecha de un modo
+  que no se hizo otra", como ver el making of de Mandalorian o pelis de
+  los 80 con efectos practicos.
+- Gaston (productor) va a dar algo de plata para hacer pruebas mejores
+  en un lugar mas lindo.
+
+--- PROXIMOS PASOS ACORDADOS ---
+
+1. Toni debe armar un moodboard/editado de referencias visuales claras
+   (incluyendo video de Gorillaz y otros).
+2. Definir la estetica de personajes con mas consistencia (German sugiere
+   usar AI como Mid Journey o Crea para iterar rapido).
+3. German va a ver internamente en 3DAR si puede meter a alguien a
+   "jugar un poco" con el pipeline.
+4. Antes de gastar plata en filmacion, bajar la pipeline con la referencia
+   visual definida.
+
+================================================================================

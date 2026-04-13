@@ -1,0 +1,18 @@
+# Source files (too large for git)
+*.pptx
+*.pdf
+*.mp4
+
+# Generation scripts
+generate-images*.sh
+
+# Patapim
+.patapim/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+/tmp/
+slides/
